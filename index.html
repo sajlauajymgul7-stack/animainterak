@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Interactive Button</title>
+
+<style>
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#111;
+}
+
+.btn{
+    padding:15px 40px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    background:#ff4b7d;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* эффект при наведении */
+.btn:hover{
+    transform:scale(1.1);
+    background:#ff2e63;
+}
+
+/* эффект при нажатии */
+.btn:active{
+    transform:scale(0.95);
+}
+</style>
+
+</head>
+
+<body>
+
+<button class="btn">Нажми</button>
+
+</body>
+</html>
